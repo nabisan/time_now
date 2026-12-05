@@ -1,0 +1,8 @@
+time_now: wall clock and timing counter as i64 nanoseconds.
+
+Builds on 64-bit Linux and macOS.
+
+  make check
+  make bench
+
+MIT, see LICENSE.
